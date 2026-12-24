@@ -15,7 +15,7 @@ from src.utils import save_object
 
 @dataclass
 class DataTransformationConfig:
-    preprocessor_obj_file_path: str = os.path.join('artifacts', "preprocessor.pkl")
+    preprocessor_obj_file_path: str = os.path.join('artifact', "preprocessor.pkl")
 
 class DataTransformation:
     def __init__(self):
